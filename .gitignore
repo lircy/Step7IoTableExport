@@ -1,0 +1,8 @@
+.vs/
+obj/
+bin/
+*.nrmap
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
